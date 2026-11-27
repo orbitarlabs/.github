@@ -6,8 +6,3 @@
 </p>
 
 **Quantum simulation at native speed, powered by Rust.**
-
-A high-performance electronic structure engine written entirely in Rust.
-
-- [orbitaR](https://github.com/orbitarlabs/orbitaR): the engine (Kohn–Sham DFT, plane waves, PAW; LDA, PBE, r²SCAN)
-- `pip install orbitar` · [PyPI](https://pypi.org/project/orbitar/) · [orbitarlabs.org](https://orbitarlabs.org)
